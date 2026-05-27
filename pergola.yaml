@@ -3,7 +3,7 @@ version: v1
 components:
   - name: rustfs
     docker:
-      image: rustfs/rustfs:latest
+      image: rustfs/rustfs:1.0.0-beta.2
     user: 10001
     ports:
       - 9000
@@ -41,10 +41,10 @@ components:
     storage:
       - name: rustfs-data-0
         path: /data/rustfs0
-        size: 1000Mi
+        size: 2000Mi
       - name: rustfs-data-1
         path: /data/rustfs1
-        size: 1000Mi
+        size: 2000Mi
       - name: logs
         path: /app/logs
         size: 1Gi
