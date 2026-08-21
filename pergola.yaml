@@ -3,7 +3,7 @@ version: v1
 components:
   - name: rustfs
     docker:
-      image: rustfs/rustfs:1.0.0-beta.2
+      image: rustfs/rustfs:latest
     user: 10001
     ports:
       - 9000
